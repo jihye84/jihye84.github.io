@@ -259,4 +259,17 @@ window.SHELVES = [
         tags: ['애니메이션', '생존 기술'] },
     ],
   },
+  {
+    id: 'teacher',
+    name: '선생님 도구',
+    color: '#b0507a',
+    intro: '수업 밖에서 선생님의 일을 덜어 주는 도구예요. 학생 사이에 일이 생겼을 때처럼 정신없는 순간에도 빠뜨리지 않고 묻고, 들은 그대로 기록하도록 돕습니다.',
+    en: {"name": "Teacher’s Tools", "intro": "Tools that lighten a teacher’s work outside the lesson itself — helping you ask everything and record exactly what you heard, even in a hectic moment such as a conflict between students."},
+    works: [
+      { repo: 'saan', title: '사안 확인 도우미', line: '학생 면담을 받아 적으며 사안 확인 질문지 채우기',
+        en: {"title": "Incident Interview Helper", "line": "Fill in an incident checklist while a student’s words are transcribed", "body": "When students get into a fight or something is damaged at school, this tool walks the teacher through the interview one question at a time, each with a gentle phrasing a first grader understands. Tap the microphone and the child’s words are transcribed into the current question; if they mention an answer to another question along the way, it goes there too and that question is skipped later. Follow-up questions disappear when the answer is no (no injury, no need to ask where it hurts), and when a child changes their story the newer answer is kept while the first one stays on record. Interview two students separately and compare their answers side by side, then save the comparison and each statement as a pastel Word file. Everything stays on the device.", "tags": ["Voice transcription", "Teacher’s work"]},
+        body: '학생끼리 다툼이나 기물 파손이 생겼을 때, 면담하며 확인 질문지를 한 장씩 채워 가는 도구예요. 질문마다 1학년도 알아듣는 쉬운 말이 함께 나오고, 마이크를 누르면 학생 말이 그 칸에 받아 적혀요. 다른 질문의 답을 엉겁결에 말하면 그 칸에도 들어가고 나중에 건너뜁니다. 다친 곳이 없다고 하면 어디를 다쳤는지는 묻지 않고, 말이 바뀌면 처음 말을 남긴 채 뒤 말로 고쳐요. 두 학생을 따로 면담해 답을 나란히 비교하고, 비교표와 진술을 파스텔 Word 파일로 저장할 수 있어요. 내용은 기기 안에만 저장됩니다.',
+        tags: ['음성 받아쓰기', '교사 업무'] },
+    ],
+  },
 ];
