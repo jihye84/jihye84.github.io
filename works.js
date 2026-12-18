@@ -59,8 +59,8 @@ window.SHELVES = [
     id: 'sound',
     name: '소리와 음악',
     color: '#c8433b',
-    intro: '음악을 눈으로 보는 작품들이에요. 음계를 계단으로, 화음을 나침반으로, 세계의 리듬을 지구본 위에 펼쳐 들으면서 구조를 함께 볼 수 있게 했습니다.',
-    en: {"name": "Sound & Music", "intro": "Ways to see music. Scales become a staircase, harmony a compass, and the world’s rhythms spread across a globe — so you hear the structure while you watch it."},
+    intro: '음악을 눈으로 보고 직접 불러 보는 작품들이에요. 음계를 계단으로, 화음을 나침반으로, 세계의 리듬을 지구본 위에 펼쳐 들으면서 구조를 함께 볼 수 있게 했고, 혼자 노래해도 화음이 쌓입니다.',
+    en: {"name": "Sound & Music", "intro": "Ways to see music, and to sing it. Scales become a staircase, harmony a compass, and the world’s rhythms spread across a globe — so you hear the structure while you watch it. Sing alone, and harmonies gather around you."},
     works: [
       { repo: 'musicstairs', title: '계이름 계단', line: '반음마다 30°씩 돌아 오르는 붐웨커 색 나선 계단',
         en: {"title": "Solfège Staircase", "line": "A spiral staircase of twelve notes in Boomwhacker colours", "body": "Each of the twelve notes is one step, and each semitone turns 30°, so one octave makes exactly one full turn. Like xylophone bars, steps grow shorter as the pitch rises. Play a piece and each voice sends its own ball up and down the stairs, tracing its path, while the name and function of the sounding chord appear alongside.", "tags": ["3D", "Harmony"]},
@@ -87,6 +87,10 @@ window.SHELVES = [
         title: "하루 한 곡 일력", line: "366일, 하루 한 곡씩 만나는 클래식 기악 명곡",
         body: "2월 29일까지 1년 366일, 날마다 한 곡씩 기악 명곡을 소개하는 만년달력입니다. 오늘 날짜의 곡이 바로 열리고, 곡에 어울리는 그림과 바탕체 소개글이 함께 나와요. 듣기를 누르면 작은 플레이어가 화면에 붙어 소개글을 읽으면서 그날의 추천 연주를 들을 수 있고, 탁상 화면이나 휴대폰 잠금화면용 배경화면으로 저장할 수도 있습니다.",
         tags: ["일력", "클래식"] },
+      { repo: 'soloacappella', title: '혼자 부르는 아카펠라', line: '노래하면 실시간으로 화음을 쌓아 주는 목소리들',
+        en: {"title": "Solo A Cappella", "line": "Sing alone and harmonies join in, in real time", "body": "Sing, and the app recognises your pitch and adds harmony parts on the spot. Stack up to five parts — thirds, fourths, fifths, sixths, octaves and sevenths or ninths for tension — that follow the key you choose, or hold a chord and let four voices back you up. The parts can sing in your own voice, in a mixed group made by reshaping it, or in a synthesised choir sound. It can also find your key and record your performance. Use earphones, ideally wired.", "tags": ["Singing", "Harmony"]},
+        body: '노래를 부르면 음높이를 바로 알아듣고 화음을 함께 불러 줍니다. 3도·4도·5도·6도와 옥타브, 7도·9도 텐션을 다섯 성부까지 쌓으면 고른 조에 맞춰 따라오고, 코드를 누르면 네 성부가 받쳐 줘요. 화음은 내 목소리, 내 목소리를 바꿔 만든 혼성, 합성한 합창음 중에서 고를 수 있습니다. 부르는 노래의 조를 찾아 주고 녹음도 할 수 있어요. 이어폰을 끼고 부르며, 유선 이어폰을 권해요.',
+        tags: ['노래', '화음'] },
     ],
   },
   {
